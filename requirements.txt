@@ -1,0 +1,7 @@
+# This script requires the QGIS Python environment.
+# The following libraries are part of QGIS and cannot be installed via standard pip:
+# qgis.core
+# processing
+
+# To run this script, you must execute it within the QGIS Python Console
+# or use a python environment that has qgis bindings installed.
